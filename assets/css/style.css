@@ -1,0 +1,233 @@
+/* assets/css/style.css */
+@import url('https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap');
+
+:root {
+    --primary: #0a2540;
+    --primary-dark: #051a2c;
+    --primary-light: #1a4a6f;
+    --secondary: #00b4d8;
+    --accent: #f4a261;
+    --success: #2ecc71;
+    --danger: #e74c3c;
+    --warning: #f39c12;
+    --info: #3498db;
+    --light: #f8f9fa;
+    --dark: #212529;
+    --gray: #6c757d;
+    --border-radius: 12px;
+    --box-shadow: 0 10px 25px -5px rgba(0,0,0,0.1), 0 8px 10px -6px rgba(0,0,0,0.02);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #f5f7fa 0%, #e9edf2 100%);
+    min-height: 100vh;
+    color: var(--dark);
+}
+
+/* Navbar */
+.navbar-univ {
+    background: var(--primary);
+    box-shadow: var(--box-shadow);
+    padding: 1rem 0;
+}
+
+.navbar-univ .navbar-brand {
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: white;
+    letter-spacing: -0.5px;
+}
+
+.navbar-univ .navbar-brand img {
+    height: 40px;
+    margin-right: 10px;
+}
+
+.navbar-univ .nav-link {
+    color: rgba(255,255,255,0.85);
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.navbar-univ .nav-link:hover {
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Card */
+.card-univ {
+    background: white;
+    border: none;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    transition: transform 0.2s, box-shadow 0.2s;
+    overflow: hidden;
+}
+
+.card-univ:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 30px -12px rgba(0,0,0,0.15);
+}
+
+.card-header-univ {
+    background: var(--primary);
+    color: white;
+    padding: 1rem 1.5rem;
+    font-weight: 600;
+    border-bottom: none;
+}
+
+/* Buttons */
+.btn-univ-primary {
+    background: var(--primary);
+    border: none;
+    padding: 0.6rem 1.5rem;
+    font-weight: 500;
+    border-radius: 50px;
+    transition: all 0.2s;
+}
+
+.btn-univ-primary:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(10,37,64,0.3);
+}
+
+.btn-univ-secondary {
+    background: var(--secondary);
+    border: none;
+    padding: 0.6rem 1.5rem;
+    font-weight: 500;
+    border-radius: 50px;
+    color: white;
+}
+
+.btn-univ-outline {
+    background: transparent;
+    border: 2px solid var(--primary);
+    color: var(--primary);
+    padding: 0.5rem 1.4rem;
+    border-radius: 50px;
+    font-weight: 500;
+}
+
+.btn-univ-outline:hover {
+    background: var(--primary);
+    color: white;
+}
+
+/* Form */
+.form-control-univ {
+    border-radius: 12px;
+    border: 1px solid #dee2e6;
+    padding: 0.75rem 1rem;
+    transition: all 0.2s;
+}
+
+.form-control-univ:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 0.2rem rgba(10,37,64,0.25);
+}
+
+/* Table */
+.table-univ {
+    background: white;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    box-shadow: var(--box-shadow);
+}
+
+.table-univ thead th {
+    background: var(--primary);
+    color: white;
+    font-weight: 600;
+    border: none;
+    padding: 1rem;
+}
+
+.table-univ tbody tr:hover {
+    background: rgba(0,180,216,0.05);
+}
+
+/* Progress */
+.progress-univ {
+    height: 12px;
+    border-radius: 20px;
+    background-color: #e9ecef;
+}
+
+.progress-univ .progress-bar {
+    background: linear-gradient(90deg, var(--secondary), var(--primary));
+    border-radius: 20px;
+}
+
+/* Footer */
+.footer-univ {
+    background: var(--primary-dark);
+    color: rgba(255,255,255,0.7);
+    padding: 2rem 0;
+    margin-top: 4rem;
+}
+
+.footer-univ a {
+    color: rgba(255,255,255,0.7);
+    text-decoration: none;
+}
+
+.footer-univ a:hover {
+    color: white;
+}
+
+/* Alert */
+.alert-univ {
+    border-radius: 12px;
+    border: none;
+    box-shadow: var(--box-shadow);
+}
+
+/* Dashboard Cards */
+.stats-card {
+    text-align: center;
+    padding: 1.5rem;
+    border-radius: var(--border-radius);
+    color: white;
+    transition: transform 0.2s;
+}
+
+.stats-card:hover {
+    transform: translateY(-5px);
+}
+
+.stats-card i {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.stats-card h3 {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+/* Badge Status */
+.badge-status {
+    padding: 0.4rem 0.8rem;
+    border-radius: 50px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.badge-draft { background: #6c757d; color: white; }
+.badge-submitted { background: #17a2b8; color: white; }
+.badge-doc_review { background: #ffc107; color: #212529; }
+.badge-exam_scheduled { background: #fd7e14; color: white; }
+.badge-exam_done { background: #007bff; color: white; }
+.badge-announced { background: #6f42c1; color: white; }
+.badge-completed { background: #28a745; color: white; }
+.badge-need_revision { background: #dc3545; color: white; }
